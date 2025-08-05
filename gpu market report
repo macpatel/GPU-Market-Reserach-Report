@@ -1,0 +1,60 @@
+# Global GPU Market Report – August 2025
+
+1. Executive snapshot
+Graphics processing units (GPUs) have moved from a largely gaming-centric component to the beating heart of the artificial-intelligence economy. Hyperscalers’ race to build AI data-centres, an uptick in professional visualization, and a modest rebound in gaming PC builds are combining to lift the market out of the volatility seen during the pandemic and crypto-bust years. Industry estimates now place the total addressable GPU market between USD 80 billion and USD 85 billion in 2025, with some methodologies that include accelerator-class devices putting the figure well above USD 230 billion. Whichever yardstick is used, double-digit expansion through 2030 is widely expected, underpinned by AI spend that is on track to exceed USD 350 billion next year. 
+The Washington Post
+Mordor Intelligence
+Yahoo Finance
+
+2. Market size, structure and growth dynamics
+Mordor Intelligence pegs 2025 GPU revenue at USD 82.7 billion and projects a compound annual growth rate (CAGR) of roughly 33 % to reach USD 352.6 billion by 2030, driven chiefly by AI-centric compute workloads. A June-2025 Yahoo Finance analysis that counts accelerator cards destined for high-performance computing (HPC) and advanced driver-assistance systems (ADAS) places 2030 revenue nearer USD 237 billion, implying a 22–23 % CAGR. The discrepancy highlights the market’s segmentation:
+
+Data-centre & cloud AI (currently ~40 % of sales) – fastest-growing slice, supported by hyperscaler capex.
+
+Gaming & consumer PCs (~35 %) – recovering after post-pandemic inventory corrections.
+
+Workstation & professional visualization (~15 %) – buoyed by CAD/CAE upgrades and media rendering.
+
+Edge/automotive & emerging devices (~10 %) – fed by ADAS, robotics and XR headsets. 
+Mordor Intelligence
+Yahoo Finance
+
+3. Demand drivers
+Data-centre demand is the locomotive: Dell’Oro Group recorded a 53 % year-on-year spike in hyperscaler infrastructure spending in Q1 2025, most of it earmarked for GPU-accelerated AI clusters. On the client side, Jon Peddie Research reports that discrete add-in board (AIB) shipments climbed 8.5 % quarter-on-quarter in Q1 2025 thanks to the ramp of Nvidia’s Blackwell architecture, even though overall PC GPU units—including integrated solutions—fell 12 % due to seasonal softness. Cloud gaming subscriptions, generative-AI PCs, and the first wave of AI-enhanced consoles expected in 2026 are additional tailwinds. 
+CIO Dive
+Jon Peddie Research
+Jon Peddie Research
+
+4. Competitive landscape
+Nvidia remains the undisputed leader, controlling an estimated 80-plus % of the data-centre GPU market and more than 70 % of discrete gaming boards. Fiscal-Q1 2025 revenue surged to USD 26 billion—over three times the prior-year quarter—thanks to the H100’s sustained demand and early Blackwell shipments. 
+NVIDIA Newsroom
+
+AMD is narrowing the gap with its Instinct MI300 family, which doubles bandwidth and radically improves FP8 throughput. Analysts expect MI300 variants to cross the half-million-unit mark by mid-2026 as supply stabilises. 
+AMD
+
+Intel has re-entered the fray: Gaudi 3 PCIe cards unveiled at Computex claim 50 % lower total-cost-of-ownership for large-language-model (LLM) inference compared with incumbent solutions, and Arc Battlemage desktop GPUs are positioned to claw mid-range share from AMD. 
+Newsroom
+Monexa AI
+
+Chinese challengers such as Biren, Moore Threads and MetaX are racing to build domestically controlled stacks, helped by government-backed alliances formed in July 2025 to mitigate U.S. export controls. Both Moore Threads and MetaX have filed for IPOs that could supply more than USD 1.5 billion in fresh capital. 
+Tom's Hardware
+SiliconANGLE
+
+5. Supply-chain and policy headwinds
+While front-end fabrication remains concentrated at TSMC’s 5 nm and 3 nm nodes, packaging has become the new chokepoint: high-density CoWoS capacity is running near 95 % utilisation. U.S. export restrictions on advanced GPUs above the 4800 TOPS threshold have led Nvidia and AMD to produce downgraded “China-only” SKUs, complicating inventory planning. Conversely, Washington’s CHIPS Act incentives are encouraging on-shore assembly in Arizona and Ohio, but meaningful volume is unlikely before late-2026. In parallel, geopolitical tension has prompted Chinese OEMs to accelerate multi-sourcing of domestic accelerators, reshaping long-term demand patterns. 
+Yahoo Finance
+Tom's Hardware
+
+6. Regional lens
+
+North America: Still accounts for over 45 % of value, propelled by hyperscalers and an expanding AI-startup ecosystem.
+
+Asia-Pacific: Leads in unit shipments, underpinned by gaming demand in China and South Korea as well as Taiwanese ODM production. Export-control friction, however, is stimulating substitution with local silicon. 
+TrendForce
+
+Europe & UK: Data-centre build-out is accelerating—particularly in the Nordics—thanks to abundant renewable energy; EU Chips Act subsidies aim to reduce reliance on imported accelerators.
+
+Rest of World: India’s production-linked incentive (PLI) scheme for semiconductors is attracting GPU board assemblers, while Middle-East sovereign funds are financing AI super-computers that skew toward Nvidia and AMD hardware. (Public announcements, summer 2025).
+
+7. Five-year outlook and strategic implications
+The market’s centre of gravity will remain in data-centre AI training and inference, pushing overall GPU revenue past USD 300 billion by 2030 even under conservative shipment assumptions. Vendors able to deliver end-to-end stacks—silicon, software frameworks, and reference systems—will capture the richest margins. At the same time, scarcity of advanced packaging, energy-hungry datacentres, and ongoing policy fractures mean supply assurance and localisation strategies are now board-level priorities for OEMs and hyperscalers alike. For investors, elevated growth expectations justify premium valuations but heighten sensitivity to node delays or AI cyclical downturns. For enterprise buyers, competitive pressure among Nvidia, AMD, Intel and a cohort of regional newcomers should translate into broader choices, more open software stacks, and—eventually—more favourable pricing per FLOP/Watt.
